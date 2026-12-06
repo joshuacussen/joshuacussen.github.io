@@ -24,7 +24,7 @@ body {
   color: var(--fg);
   font: 1rem/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
-main { max-width: 52rem; margin: 0 auto; padding: 4rem 1.25rem; }
+main { max-width: 52rem; margin: 0 auto; padding: 3rem 1.25rem; }
 h1 { font-size: 2.25rem; margin: 0 0 .5rem; }
 header p { color: var(--muted); margin: 0 0 2.5rem; }
 a { color: var(--accent); }
